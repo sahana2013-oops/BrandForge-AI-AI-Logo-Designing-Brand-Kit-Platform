@@ -1,0 +1,27 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local runtime database, generated assets & API settings
+backend/data/
+
+# Logs, archives & OS files
+*.log
+*.zip
+npm-debug.log*
+.DS_Store
+Thumbs.db
